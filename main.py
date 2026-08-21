@@ -376,8 +376,8 @@ def main():
     print("=== Mini NPU Simulator ===")
     while True:
         print("\n[모드 선택]")
-        print("1. 사용자 입력 (3x3)")
-        print("2. data.json 분석")
+        print("1. [모드1] 사용자 입력 (3x3)")
+        print("2. [모드2] data.json 분석")
         print("3. [보너스] 패턴 생성기")
         print("4. [보너스] 최적화 성능 비교 (2D vs 1D)")
         print("0. 종료")
